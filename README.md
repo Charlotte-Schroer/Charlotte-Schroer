@@ -39,6 +39,7 @@ class Charlotte:
 Data for better risk decisions, digital tools for safety professionals, and any project where real-world operational know-how meets code.
 
 
-📄 **[Visit my CV-page](https://charlotte-schroer.github.io/curriculum-vitae/)**
 
-<p align="center"><i>⭐ Thanks for stopping by!</i></p>
+
+
+📄 **[CV](https://charlotte-schroer.github.io/curriculum-vitae/)**
